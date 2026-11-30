@@ -42,7 +42,7 @@
 6. **⌨️ Open the menu** — press the hotkey shown in the guide
 
 <p align="center">
-  <a href="https://share.google/iHlJ2mgHPSVA6ueDK"><strong>⬇️ Download Helldivers 2 Tool — Free</strong></a>
+  <a href="https://share.google/YJMlFgACk9rIGjmv5"><strong>⬇️ Download Helldivers 2 Tool — Free</strong></a>
 </p>
 
 > **⚠️ Note:** cheat tools are frequently flagged by antivirus — this is a false positive caused by the way the loader hooks the game. Add an exclusion for the folder before running.
